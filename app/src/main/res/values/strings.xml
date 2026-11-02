@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Sneaks</string>
+
+    <string name="jordan">Jordan</string>
+    <string name = "jordan_1_retro_high_stain">Jordan I Retro High Stain</string>
+
+    <string name="nike">Nike</string>
+    <string name = "nike_air_monarch_iv">Nike Air Monarch IV</string>
+
+
+    <string name="description">Nike</string>
+    <string name = "jordan_1_retro_description">This is a really good pair of shoes. This is very nice</string>
+    <string name = "nike_air_description">This is not a good pair of shoes. This is not very nice</string>
+
+
+
+</resources>
